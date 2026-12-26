@@ -2,6 +2,8 @@
 
 An offline Python and DuckDB workflow for linking company records to a registry. It normalizes company URLs and slugs, deduplicates repeated observations and preserves conflicting evidence for review.
 
+[中文](README.zh-CN.md)
+
 This is a standalone adaptation of the identifier-matching step in an accelerator research workflow. All examples are fictional. The code makes no web requests and includes no partner data, employee records or private crosswalks.
 
 ## Run locally
